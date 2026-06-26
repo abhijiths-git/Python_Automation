@@ -1,0 +1,12 @@
+# Python virtual sandbox environment
+venv/
+
+# VS Code specific workspace shortcuts
+*.code-workspace
+
+# Python compiled bytecode cache folders
+__pycache__/
+*.pyc
+
+# Pytest execution cache folders
+.pytest_cache/
