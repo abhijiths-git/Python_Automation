@@ -1,6 +1,6 @@
 # Test 1: A simple logical pass
 def test_math_addition():
-    assert 1 + 1 == 2
+    assert 2 + 2 == 4
 
 # Test 2: Simulating what happens when data matches expectations
 def test_data_comparison():
