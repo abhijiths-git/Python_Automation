@@ -1,4 +1,6 @@
 class ExamplePage:
+    """Page Object Model for the Example Domain homepage."""
+
     def __init__(self, page):
         self.page = page
         self.url = "https://example.com"
