@@ -1,0 +1,11 @@
+class ExamplePage:
+    def __init__(self, page):
+        self.page = page
+        self.url = "https://example.com"
+        self.heading = page.locator("h1")
+
+    def navigate(self):
+        self.page.goto(self.url)
+
+    def get_heading_text(self):
+        return self.heading.inner_text()
