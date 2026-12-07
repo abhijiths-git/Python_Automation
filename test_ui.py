@@ -8,4 +8,4 @@ def test_web_page_title(page):
     web_app.navigate()
     actual_heading = web_app.get_heading_text()
     
-    assert actual_heading == "Example Domain"
+    assert actual_heading == "Welcome to the-internet"
