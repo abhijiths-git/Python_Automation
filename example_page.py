@@ -3,7 +3,7 @@ class ExamplePage:
 
     def __init__(self, page):
         self.page = page
-        self.url = "https://example.com"
+        self.url = "https://the-internet.herokuapp.com/"
         self.heading = page.locator("h1")
 
     def navigate(self):
